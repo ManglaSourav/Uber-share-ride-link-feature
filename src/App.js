@@ -1,25 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import * as React from 'react';
+import Map, { NavigationControl } from 'react-map-gl';
+import Test from "./sample"
+import Testt from "./Testt"
+const accessToken = 'pk.eyJ1IjoiZGV2bGlucm9jaGEiLCJhIjoiY2t2bG82eTk4NXFrcDJvcXBsemZzdnJoYSJ9.aq3RAvhuRww7R_7q-giWpA';
 
-function App() {
+export default function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Test></Test>
+    // <Map
+    //   mapboxAccessToken={accessToken}
+    //   initialViewState={{
+    //     longitude: -122.4,
+    //     latitude: 37.8,
+    //     zoom: 14,
+    //     // width: window.innerWidth,
+    //     // height: window.innerHeight
+    //   }}
+    //   style={{ width: 3000, height: 1600 }}
+    //   mapStyle="mapbox://styles/mapbox/streets-v12"
+    // >
+    //   <NavigationControl />
+
+    // </Map>
   );
 }
-
-export default App;
+// const source = [96.8104, 32.7858]; // New York
+// const destination = [-96.650400, 33.221400]; // Brooklyn
